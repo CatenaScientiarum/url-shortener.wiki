@@ -8,4 +8,4 @@ With this tool, users can:
 
 Use the wiki to learn more about setup, features, and future improvements.
 
-![Project Logo](https://www.dropbox.com/scl/fi/mhhw4evikwn2fz9pjhh5m/standard.gif?rlkey=wbzkbtcx1yby17wq07wcrqd3f&st=sfnbvh6j&raw=1)
+![alt](https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExZGVhb2RzajFpaXhvMzcwb3Y2MTZtZmV5eGh5bmV2eG56ZmpjbTAzcCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/9SmJ7bHZNmEN64a7Mp/giphy.gif)
