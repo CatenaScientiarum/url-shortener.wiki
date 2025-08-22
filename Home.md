@@ -8,4 +8,11 @@ With this tool, users can:
 
 Use the wiki to learn more about setup, features, and future improvements.
 
-![alt](https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExZGVhb2RzajFpaXhvMzcwb3Y2MTZtZmV5eGh5bmV2eG56ZmpjbTAzcCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/9SmJ7bHZNmEN64a7Mp/giphy.gif)
+## Meet the team 
+
+|    Picture    |  Profile Link |
+| ------------- | ------------- |
+| <img src="https://avatars.githubusercontent.com/u/94171642?v=4" alt="Yaroslav" width="100"/>  | <div align="center">   <a href="https://github.com/CatenaScientiarum">Yaroslav</a> </div>  |
+| <img src="https://avatars.githubusercontent.com/u/88491277?v=4" alt="Yaroslav" width="100"/>  | <div align="center">   <a href="https://github.com/das3816">das3816</a> </div>  |
+| <img src="https://avatars.githubusercontent.com/u/174840922?v=4" alt="Yaroslav" width="100"/>  | <div align="center">   <a href="https://github.com/GalacticaUA">GalacticaUA</a> </div>  |
+
