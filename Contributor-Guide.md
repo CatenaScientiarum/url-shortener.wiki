@@ -6,8 +6,7 @@ This page is for all of you who are willing to contribute to the project. You ca
 
  - Keep functions singular
  - Comments where needed
- - Python in snake_case
- - Java, C++, JS in camelCase
+ - JS in camelCase
 
 ## Commit
 
