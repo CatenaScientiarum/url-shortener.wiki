@@ -14,5 +14,5 @@ Use the wiki to learn more about setup, features, and future improvements.
 | ------------- | ------------- |
 | <img src="https://avatars.githubusercontent.com/u/94171642?v=4" alt="Yaroslav" width="100"/>  | <div align="center">   <a href="https://github.com/CatenaScientiarum">Yaroslav</a> </div>  |
 | <img src="https://avatars.githubusercontent.com/u/88491277?v=4" alt="Yaroslav" width="100"/>  | <div align="center">   <a href="https://github.com/das3816">das3816</a> </div>  |
-| <img src="https://avatars.githubusercontent.com/u/174840922?v=4" alt="Yaroslav" width="100"/>  | <div align="center">   <a href="https://github.com/GalacticaUA">GalacticaUA</a> </div>  |
+| <img src="https://avatars.githubusercontent.com/u/174840922?v=4" alt="Yaroslav" width="100"/>  | <div align="center">   <a href="https://github.com/GalacticaUA">GalacticaUA</a> (Used [twink account](https://github.com/GalacticaSWE) from the start ) </div>  |
 
