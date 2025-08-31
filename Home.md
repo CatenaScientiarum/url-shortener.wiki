@@ -1,10 +1,7 @@
 ## Welcome to the **LinkForge** wiki!
 
-This project is a website for creating and managing short links.  
-With this tool, users can:  
-- Generate short links from long URLs.  
-- Create QR codes for links.  
-- Easily share and manage their shortened links.  
+**Project Description and Purpose:**
+*LinkForge is a tool that shortens long URLs into simple, shareable links and generates QR codes for quick access. Its purpose is to make link sharing easier, more accessible, and efficient across different platforms.*
 
 Use the wiki to learn more about setup, features, and future improvements.
 
