@@ -3,6 +3,13 @@
 **Project Description and Purpose:**
 *LinkForge is a tool that shortens long URLs into simple, shareable links and generates QR codes for quick access. Its purpose is to make link sharing easier, more accessible, and efficient across different platforms.*
 
+**A clear list of main features for LinkForge:**
+- URL shortening for long links
+- QR code generation for each shortened link
+- Easy sharing across platforms
+- Fast and user-friendly interface
+- Efficient link management
+
 Use the wiki to learn more about setup, features, and future improvements.
 
 ## Meet the team 
